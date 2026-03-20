@@ -1,6 +1,6 @@
 # ⚓ shipwatch — Maritime & Vehicle Intelligence
 
-**MMSI vessel lookup, AIS position, Norwegian fishing vessel registry, licence plate lookup, and automatic owner OSINT pipeline**
+***MMSI vessel lookup, AIS position, Norwegian fishing vessel registry, licence plate lookup, and automatic owner OSINT pipeline***
 
 Part of the [Midgardsson OSINT Kit](https://github.com/Midgardsson). Resolves a vessel or vehicle to its owner, then automatically runs a Brreg corporate lookup, Konkursregisteret check, OpenSanctions screen, and web dork against the owner's name.
 
